@@ -1,0 +1,16 @@
+{
+  "name": "task-tracker-api",
+  "version": "1.0.0",
+  "description": "A small REST API for tracking tasks, built with plain Node.js and no dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Kyle Price",
+  "license": "MIT"
+}
